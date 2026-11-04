@@ -5,6 +5,8 @@ import logging
 import time
 from collections import deque
 
+import utils.transport
+import utils.session
 log = logging.getLogger("worker")
 
 

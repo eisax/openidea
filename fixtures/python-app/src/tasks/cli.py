@@ -6,6 +6,8 @@ from datetime import date, timedelta
 from .models import Priority, TaskList
 
 
+import utils.transport
+import utils.session
 def build_demo() -> TaskList:
     today = date.today()
     tasks = TaskList()
